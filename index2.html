@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Your Name] - Professional Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom Styles (Minimal) -->
+    <style>
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #e0e0e0;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #0f0f23, #1a1a2e);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        .hero-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid #00d4ff;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+        .btn-custom {
+            background: #00d4ff;
+            color: #1a1a2e;
+            border: none;
+        }
+        .btn-custom:hover {
+            background: #0099cc;
+        }
+        .card {
+            background: rgba(177, 171, 171, 0.89);
+            border: none;
+            box-shadow: 0 5px 15px rgba(218, 213, 213, 0.3);
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            transition: transform 0.3s ease;
+        }
+        footer {
+            background: #0f0f23;
+        }
+        .navbar-brand, .nav-link {
+            color: #00d4ff !important;
+        }
+        .nav-link:hover {
+            color: #0099cc !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#hero"> Sujal Ostwal </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-bg text-center">
+        <div class="container">
+            <img src="a1.jpg" alt="Your Photo" class="hero-img mb-4">
+            <h1 class="display-4 text-primary">Sujal Ostwal</h1>
+            <p class="lead">Software Developer | Tech Enthusiast,Full-Stack Developer,Python Developer,Web Developer,Developer | Continuous Learner</p>
+            <a href="#contact" class="btn btn-custom btn-lg">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 text-primary">About Me</h2>
+            <p class="text-center">I am a passionate technology enthusiast with a strong interest in software development and problem-solving. I enjoy learning new technologies and building practical solutions.</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5 bg-dark text-light">  <!-- Added 'text-light' class here -->
+        <div class="container">
+            <h2 class="text-center mb-4 text-primary">Skills</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card p-3 mb-3">
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="fab fa-html5 text-primary me-3"></i>
+                            <span>HTML5 & CSS3</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="fab fa-js text-primary me-3"></i>
+                            <span>JavaScript (ES6+)</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="fab fa-react text-primary me-3"></i>
+                            <span>React & Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-3">
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="fab fa-python text-primary me-3"></i>
+                            <span>Python & Django</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="fas fa-database text-primary me-3"></i>
+                            <span>SQL & MongoDB</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="fab fa-git text-primary me-3"></i>
+                            <span>Git & Version Control</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 text-primary">Projects</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <img src="[Project 1 Image URL]" class="card-img-top" alt="Project 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Web-Based Student Management System</h5>
+                            <p class="card-text">Built a web application to manage student records, including registration, updates, and data retrieval. The project focuses on backend logic, database management, and user-friendly interfaces, showcasing full-stack development skills.</p>
+                        
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <img src="[Project 2 Image URL]" class="card-img-top" alt="Project 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Smart IoT Monitoring System</h5>
+                            <p class="card-text">Developed an IoT-based monitoring system to collect and analyze real-time sensor data using IP-based protocols. The system enables remote monitoring, improves efficiency, and demonstrates the practical use of IoT communication models and cloud integration.</p>
+                           
+                        </div>
+                    </div>
+                </div>
+                <!-- Add more projects as needed -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-5 bg-dark">
+        <div class="container">
+            <h2 class="text-center mb-4 text-primary">Experience & Education</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card p-3">
+                        <h5>Web Deloper intern | Wisdom Sprouts</h5>
+                        <p>2026 – Present Built responsive web interfaces and supported basic backend integration</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card p-3">
+                        <h5>Software Engineer | SNJB College of Engineering</h5>
+                        <p>SNJB College of Engineering, 2023 – 2027
+                           Bachelor’s Degree in Computer Science
+                           Key Subjects: Data Structures, DBMS, Operating Systems, Web Development</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-dark">
+        <div class="container">
+            <h2 class="text-center mb-4 text-primary">Contact Me</h2>
+            <form id="contactForm" class="mx-auto" style="max-width: 600px;">
+                <div class="mb-3">
+                    <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="mb-3">
+                    <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="mb-3">
+                    <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-custom w-100">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-3 text-center">
+        <div class="container">
+            <p>&copy; 2026 Sujal Ostwal. All rights reserved.</p>
+            <a href="https://www.linkedin.com/in/sujal-ostwal-157557270?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="text-primary me-3"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.linkedin.com/in/sujal-ostwal-157557270?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="text-primary me-3"><i class="fab fa-github"></i></a>
+            
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you! Your message has been sent. (Demo only; integrate with EmailJS or a backend for real functionality.)');
+            // For real sending: Use EmailJS or a server-side solution.
+        });
+    </script>
+</body>
+</html>
